@@ -48,7 +48,9 @@ class Cajero:
             else:
                 print("Opción no válida.")
 
+
                                  
 cliente = Cajero("Jeison", 500000) # Crear objeto
 
-cliente.menu() # Ejecutar programa
+cliente.menu() # Ejecutar programa e
+
